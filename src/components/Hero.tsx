@@ -5,6 +5,7 @@ import { personalInfo } from '../data/portfolioData';
 import { GiCompass, GiAnchor, GiOpenTreasureChest, GiShipWreck } from 'react-icons/gi';
 import { FiDownload, FiMail, FiFolderPlus } from 'react-icons/fi';
 import profileImg from "../assets/profile.jpeg";
+import arvind_resume from "../assets/Arvind_Resume.pdf";
 
 const TYPING_PHRASES = [
   'AI/ML Developer',
@@ -293,7 +294,7 @@ const Hero = () => {
             </motion.button>
 
             <motion.a
-              href="/resume.pdf"
+              href={arvind_resume}
               download
               className="btn-outline-gold flex items-center gap-2"
               whileHover={{ scale: 1.05 }}
